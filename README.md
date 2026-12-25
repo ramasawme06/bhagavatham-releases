@@ -7,7 +7,7 @@ A free Android app for learning the Sreemad Bhagavatham:
 - Listen instead of reading: download a canto's recorded stories once, then they play without internet (or use the phone's own voice)
 - Bookmarks, reading progress, text size and reading speed
 
-Cantos 1 to 8 are in. Cantos 9 to 12 are coming.
+All 12 cantos are in: 335 chapters, with recorded stories for every one.
 
 ## Install
 
